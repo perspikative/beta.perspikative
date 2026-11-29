@@ -51,7 +51,7 @@ related_articles:
 ---
 
 <p>
-  « Perspikative continuait son périple dans l’amélioration de son site, cherchant les moindres détails qui n’allaient pas. Puis quelque chose de frappant : le portfolio ne convenait pas. Ses idées étaient différentes, Perspikative voulait quelque chose de différent. Contempler est un art, et c’est ainsi que le portfolio du site est devenu magnifique... »
+  « Perspikative poursuivait encore et toujours son périple dans l’amélioration de son site, cherchant les moindres détails qui n’allaient pas. Et Perspikative eut une vision. Une vision profonde, qui ouvrait des possibilités infinies. Et tout naturellement, Perspikative avait créé les profils Perspikative… »
 </p>
 <br>
 
