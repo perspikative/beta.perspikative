@@ -61,7 +61,7 @@ related_articles:
 </p>
 <br>
 
-<p><strong>1. Une galerie dynamique</strong></p>
+<p><strong>1. Les profils Perspikative</strong></p>
 <p>
   C'est le début de tout. Avant, les galeries du portfolio était très lourde à charger. La page chargeait simultanément 2 versions de la galerie, une version desktop (ordinateur) et une version mobile. Résultat : la page chargeait lentement, et consommait plus de données pour récupérer les éléments. La structure de la page était aussi plus conséquente. Mais j'ai décidé de remédier à ça...
 </p>
