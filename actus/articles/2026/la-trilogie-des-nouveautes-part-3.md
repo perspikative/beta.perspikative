@@ -83,7 +83,7 @@ related_articles:
 
 <p><strong>2. Vos p'tits favoris</strong></p>
 <p>
-  Les profils ne sont pas anodins. Ils permettent aussi de sauvegarder vos œuvres favorites ! Si vous êtes connectés, les œuvres que vous likées sont sauvegardées sur votre profil dans la section principale :
+  Les profils ne sont pas anodins. Ils permettent aussi de sauvegarder vos œuvres favorites ! Si vous êtes connectés, les œuvres que vous likées sont sauvegardées sur votre profil dans la section principale. Vous poyvez même cliquer dessus pour retourner voir le dessin de plus près avec toutes ses infos :
 </p>
 <div class="article-image">
   <img src="/pics/actus/articles/2026/pics/profile-liked-artworks.webp" alt="Image d'illustration - Galerie d'œuvres likées sur le profil" loading="lazy">
@@ -93,6 +93,9 @@ related_articles:
 </p>
 
 <p><strong>3. Public ou privé ?</strong></p>
+<p>
+  Les profils publics sont faits pour mettre en valeur votre présence sur Internet. Perspikative réunis de nombreux créatifs et artistes, et cette fonctionnalité, encore prématurée, vous permettra de mettre en avant vos réseaux sociaux sur Internet dans le futur. 
+</p>
 <p>
   Par défaut, votre profil est privé. Cette section vous permet de choisir si vous souhaitez la garder privé ou le rendre public. Si il est public, aucune information personnelle vulnérable n'est visible par d'autres. Seuls le nom d'utilisateur, le nom affiché, la photo de profil, la bio et votre date d'inscription sont publiques. Votre adresse mail n'est pas visible (et ne peut pas l'être, à moins que vous la mettiez en bio).
 </p>
@@ -105,7 +108,7 @@ related_articles:
 
 <p><strong>Épilogue</strong></p>
 <p>
-  Cet évènement a complètement changé la vision du site. Merci de l'intêret porté à toutes ces nouveautés pour le site, vos retours sont précieux. Je vous dis à bientôt,
+  Cet évènement a complètement changé la vision du site. Je n'ai jamais apporté d'aussi grosses mises à jour d'un seul coup sur le site. Et même si ça a demandé de nooooombreuses heures de travail, si c'était à refaire je le referai. Merci de l'intêret porté à toutes ces nouveautés pour le site, vos retours me sont précieux. Je vous cook déjà d'autres choses, vous inquiétez pas. Je vous dis à très bientôt,
 </p>
 <p>
   — Perspikative 
