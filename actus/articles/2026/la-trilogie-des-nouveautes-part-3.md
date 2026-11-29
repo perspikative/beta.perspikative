@@ -67,13 +67,16 @@ related_articles:
 {% endif %}
 <br>
 
-<p><strong>1. Une page dédiée, rien que pour vous</strong></p>
+<p><strong>1. Comme à la maison</strong></p>
 <p>
-  La page Profil est unique pour chaque Perspikativeur. Vous ne trouverez pas 2 fois la même, les profils ont été pensés pour être propre à chacun. Avec un design épuré et pratique, votre profil est entièrement personnalisable. Voici un exemple avec mon profil : 
+  La page Profil est unique pour chaque Perspikativeur. Vous ne trouverez pas 2 fois la même, les profils ont été pensés pour être propre à chacun. Avec un design épuré et pratique, votre profil est entièrement personnalisable. C'est un espace dédié et votre créativité, sentez vous comme à la maison : personnalisez votre nom d'utilisateur, votre photo de profil, bio et plus encore. Voici un exemple avec mon profil : 
 </p>
 <div class="article-image">
   <img src="/pics/actus/articles/2026/pics/profile-display.webp" alt="Image d'illustration - Page d'accueil du profil" loading="lazy">
 </div>
 <p>
-  Sentez vous comme à la maison. Personnalisez votre nom d'utilisateur, votre nom affiché, votre photo de profil, bio et plus encore.  
+  Choisissez parmis une sélection de déclinaisons de photos de profil avec la mascotte de Perspikative :
 </p>
+<div class="article-image">
+  <img src="/pics/actus/articles/2026/pics/profile-avatar-selector.webp" alt="Image d'illustration - Page d'accueil du profil" loading="lazy">
+</div>
