@@ -83,8 +83,8 @@ related_articles:
 
 <p><strong>2. Vos p'tits favoris</strong></p>
 <p>
-  Les profils ne sont pas anodins. Ils permettent de sauvegarder vos œuvres favorites
+  Les profils ne sont pas anodins. Ils permettent aussi de sauvegarder vos œuvres favorites ! Si vous êtes connectés, les œuvres que vous likées sont sauvegardées sur votre profil dans la section principale :
 </p>
 <div class="article-image">
-  <img src="/pics/actus/articles/2026/pics/profile-liked-artworks.webp" alt="Image d'illustration - Sélecteur de photo de profils avec la mascotte Perspikative" loading="lazy">
+  <img src="/pics/actus/articles/2026/pics/profile-liked-artworks.webp" alt="Image d'illustration - Galerie d'œuvres likées sur le profil" loading="lazy">
 </div>
