@@ -28,8 +28,8 @@ authors:
   - "Dsj5CIxUn8bqhhgdACxBcaB4HFB2"
 
 cta:
-  label: "Essayer la recherche"
-  url: /rechercher
+  label: "Crée ton profil"
+  url: /profile
 
 related_articles:
 - title: "La Trilogie des Nouveautés - Part 1"
@@ -63,13 +63,7 @@ related_articles:
 
 <p><strong>1. Les profils Perspikative</strong></p>
 <p>
-  cacq
-</p>
-<p>
-  Désormais, les galeries du portfolio utilise une structure commune pour chaque version du site. Que vous consultiez le site depuis votre smartphone, tablette ou depuis un ordinateur, c'est la même structure qui est utilisée. À partir de là, le poids des pages a bien diminué. Mais ici, je parle bien de « galerie dynamique ». En fait, j'utilisais différentes structures des galeries en une même page afin de disposer les œuvres d'une certaine façon. Sur mobile, 2 colonnes, et sur version desktop 3 colonnes. Mais maintenant que j'utilise une structure commune, comment choisir la disposition de mes œuvres ? Eh bien, j'ai fais appel à 2 scripts open-source...
-</p>
-<p>
-  Les scripts sont des bibliothèques JavaScript développées par <a href="https://desandro.com/" target="_blank">David Desandro</a>. On y retrouve la bibliothèque <a href="https://masonry.desandro.com" target="_blank">Masonry (v4)</a>, qui permet d'organiser les œuvres du portfolio en grille dynamique. Les images se replacent seules en fonction du code ; ainsi que la bibliothèque <a href="https://imagesloaded.desandro.com/" target="_blank">imagesLoaded (v5)</a>, facultative, mais qui permet de détecter le chargement des images et faciliter le calcul de la disposition des galeries.
+  Vous avez bien entendu !!! Les profils Perspikative sont LA nouveauté de ce chapitre final. La trilogie s'achève en laissant une fonctionnalité majeure sur le site. J'attendais tant de vous la présenter ! Par où commencer même ? Je vais essayer de faire le plus concis possible... En attendant, la fonctionnalité est dispo dès maintenant, n'hésitez pas !
 </p>
 {% if page.cta %}
 <br>
