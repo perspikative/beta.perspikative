@@ -57,16 +57,19 @@ related_articles:
 
 <p class="article-lead">🌱 Chapitre 3 : Le Grand Final</p>
 <p>
-  Ce second chapitre fait bien avancer les choses. Les nouveautés sont d'un ordre supérieur par rapport au <a href="/actus/2026/la-trilogie-des-nouveautes-part-1" target="_blank">Chapitre 1</a>. Une fois les bases posées, je me suis concentré sur un défi plus important : rendre le <a href="/portfolio" target="_blank">portfolio</a> encore plus extraordinaire et complet. Et ça n'a pas été une mince affaire...
+  Nous y sommes... Le Grand Final ! Vous n'êtes absolument pas prêts, puisque je vais Vous avez bien entendu !!! Les profils Perspikative sont LA nouveauté de ce chapitre final. La trilogie s'achève en laissant une fonctionnalité majeure sur le site. J'attendais tant de vous la présenter ! Par où commencer même ? Je vais essayer de faire le plus concis possible... En attendant, la fonctionnalité est dispo dès maintenant, n'hésitez pas !
 </p>
 <br>
-
-<p><strong>1. Les profils Perspikative</strong></p>
-<p>
-  Vous avez bien entendu !!! Les profils Perspikative sont LA nouveauté de ce chapitre final. La trilogie s'achève en laissant une fonctionnalité majeure sur le site. J'attendais tant de vous la présenter ! Par où commencer même ? Je vais essayer de faire le plus concis possible... En attendant, la fonctionnalité est dispo dès maintenant, n'hésitez pas !
-</p>
 {% if page.cta %}
 <br>
 <a href="{{ page.cta.url | escape }}" class="btn-glass">{{ page.cta.label | escape }}</a>
 <br><br>
 {% endif %}
+
+<p><strong>1. Une page dédiée, rien que pour vous</strong></p>
+<p>
+  La page Profil est unique pour chaque Perspikativeur. Vous ne trouverez pas 2 fois la même, les profils ont été pensés pour être propre à chacun. 
+</p>
+<div class="article-image">
+  <img src="/pics/actus/articles/2026/pics/profile-display.webp" alt="Image d'illustration - Page d'accueil du profil" loading="lazy">
+</div>
