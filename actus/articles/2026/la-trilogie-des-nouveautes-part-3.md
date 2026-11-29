@@ -75,8 +75,16 @@ related_articles:
   <img src="/pics/actus/articles/2026/pics/profile-display.webp" alt="Image d'illustration - Page d'accueil du profil" loading="lazy">
 </div>
 <p>
-  Choisissez parmis une sélection de déclinaisons de photos de profil avec la mascotte de Perspikative :
+  Choisissez votre photo de profil parmis une sélection de déclinaisons avec la mascotte de Perspikative :
 </p>
 <div class="article-image">
-  <img src="/pics/actus/articles/2026/pics/profile-avatar-selector.webp" alt="Image d'illustration - Page d'accueil du profil" loading="lazy">
+  <img src="/pics/actus/articles/2026/pics/profile-avatar-selector.webp" alt="Image d'illustration - Sélecteur de photo de profils avec la mascotte Perspikative" loading="lazy">
+</div>
+
+<p><strong>2. Vos p'tits favoris</strong></p>
+<p>
+  Les profils ne sont pas anodins. Ils permettent de sauvegarder vos œuvres favorites
+</p>
+<div class="article-image">
+  <img src="/pics/actus/articles/2026/pics/profile-liked-artworks.webp" alt="Image d'illustration - Sélecteur de photo de profils avec la mascotte Perspikative" loading="lazy">
 </div>
