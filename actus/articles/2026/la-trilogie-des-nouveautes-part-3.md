@@ -59,12 +59,13 @@ related_articles:
 <p>
   Nous y sommes... Le Grand Final ! Vous n'êtes absolument pas prêts, puisque je vais Vous avez bien entendu !!! Les profils Perspikative sont LA nouveauté de ce chapitre final. La trilogie s'achève en laissant une fonctionnalité majeure sur le site. J'attendais tant de vous la présenter ! Par où commencer même ? Je vais essayer de faire le plus concis possible... En attendant, la fonctionnalité est dispo dès maintenant, n'hésitez pas !
 </p>
-<br>
+
 {% if page.cta %}
 <br>
 <a href="{{ page.cta.url | escape }}" class="btn-glass">{{ page.cta.label | escape }}</a>
 <br><br>
 {% endif %}
+<br>
 
 <p><strong>1. Une page dédiée, rien que pour vous</strong></p>
 <p>
