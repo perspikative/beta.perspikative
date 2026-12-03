@@ -559,7 +559,7 @@
 }
 
 .lightbox-img-halo.is-visible {
-  opacity: 0.85;
+  opacity: 1;
 }
 
 #lightbox-img {
@@ -575,11 +575,11 @@
 
 @media (max-width: 480px) {
   .lightbox-img-halo {
-    filter: blur(14px) saturate(3.5) brightness(1.1);
+    filter: blur(18px) saturate(3) brightness(1.1);
   }
 
   .lightbox-img-halo.is-visible {
-    opacity: 0.78;
+    opacity: 0.85;
   }
 }
 
