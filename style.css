@@ -1540,7 +1540,7 @@ main.creations {
     top: 15px;
     right: 20px;
     background: rgba(0, 0, 0, 0.6);
-    padding: 22px;
+    padding: 21px;
     border-radius: 50%;
     width: 35px;
     height: 35px;
@@ -4012,8 +4012,9 @@ body {
     position: static;
     top: auto;
     transform: none;
-    width: 42px;
-    height: 42px;
+    width: 35px;
+    height: 35px;
+    padding: 21px;
     background: rgba(0, 0, 0, 0.6);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
@@ -4032,8 +4033,8 @@ body {
   }
 
   .lightbox-arrow img {
-    width: 31px;
-    height: 31px;
+    width: 33px;
+    height: 33px;
   }
 }
 
