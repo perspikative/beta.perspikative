@@ -1528,6 +1528,7 @@ main.creations {
 
   .lightbox-right h3 {
     font-size: 2.2rem;
+    position: relative;
     text-align: center;
   }
 
