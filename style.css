@@ -1539,16 +1539,18 @@ main.creations {
   .lightbox-close {
     top: 15px;
     right: 20px;
-    background: rgba(0, 0, 0, 0.6);
+    background: rgba(90, 90, 90, 0.5);
     padding: 21px;
     border-radius: 50%;
     width: 35px;
     height: 35px;
+    cursor: pointer;
     font-size: 2.2rem;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   }
-  
+
   .lightbox-close img {
     width: 26px;
     height: 26px;
@@ -3735,11 +3737,11 @@ body {
   width: 58px;
   height: 44px;
   cursor: pointer;
-  transition: all 0.1s ease;
+  transition: all 0.12s ease;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   background: rgba(0, 0, 0, 0.05);
-  box-shadow:0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   will-change: transform, box-shadow;
 }
 
