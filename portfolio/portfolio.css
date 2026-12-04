@@ -550,7 +550,7 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  filter: blur(22px) saturate(3) brightness(0.9);
+  filter: blur(26px) saturate(2.6) brightness(0.96);
   opacity: 0;
   z-index: 0;
   pointer-events: none;
@@ -575,7 +575,7 @@
 
 @media (max-width: 480px) {
   .lightbox-img-halo {
-    filter: blur(38px) saturate(2.6) brightness(1);
+    filter: blur(40px) saturate(2.6) brightness(0.96);
   }
 
   .lightbox-img-halo.is-visible {
