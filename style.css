@@ -1540,7 +1540,7 @@ main.creations {
     top: 15px;
     right: 20px;
     background: rgba(0, 0, 0, 0.6);
-    padding: 20px;
+    padding: 22px;
     border-radius: 50%;
     width: 35px;
     height: 35px;
@@ -1550,8 +1550,8 @@ main.creations {
   }
   
   .lightbox-close img {
-    width: 24px;
-    height: 24px;
+    width: 26px;
+    height: 26px;
   }
 
   .lightbox-date {
