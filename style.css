@@ -3945,7 +3945,7 @@ body {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
-  transition: opacity 0.24s ease, visibility 0.24s ease, transform 0.2s ease;
+  transition: all 0.2s ease;
 }
 
 /* 🔧 script.js pose un style inline (btn.style.opacity = '0.3' ou '1') sur
@@ -3979,7 +3979,7 @@ body {
   cursor: default;
   pointer-events: none;
   transform: translateX(0%) translateY(-50%) scale(1);
-  transition: opacity 0.24s ease, visibility 0.24s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 0.22s ease, visibility 0.22s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .lightbox-arrow img {
@@ -4027,7 +4027,7 @@ body {
   }
 
   .lightbox-arrow:hover {
-    transform: scale(1.06);
+    transform: scale(1);
     background: rgba(0, 0, 0, 0.5);
   }
 
