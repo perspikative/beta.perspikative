@@ -562,6 +562,14 @@
   opacity: 1;
 }
 
+/* Masque le halo pendant le zoom plein écran de l'œuvre (#zoom-overlay.active) :
+   fondu rapide à la fermeture, le retour se fait avec la transition normale
+   ci-dessus (0.5s) une fois la classe retirée. */
+.lightbox-img-halo.is-visible.zoom-hidden {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
 #lightbox-img {
   position: relative;
   z-index: 1;

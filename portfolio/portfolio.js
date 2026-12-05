@@ -15,6 +15,7 @@
     const zoomOverlay = document.getElementById('zoom-overlay');
     const zoomImg     = document.getElementById('zoom-img');
     const lightbox    = document.getElementById('lightbox');
+    const sourceHalo  = document.getElementById('lightbox-img-halo');
 
     if (!sourceImg || !zoomOverlay || !zoomImg) return;
 
@@ -214,6 +215,7 @@
       render();
 
       sourceImg.classList.add('zoom-source-hidden');
+      if (sourceHalo) sourceHalo.classList.add('zoom-hidden');
       zoomOverlay.classList.add('active');
 
       animateTo(fitView(), OPEN_MS, easeInOut, () => {
@@ -224,6 +226,7 @@
 
     function finishClose() {
       sourceImg.classList.remove('zoom-source-hidden');
+      if (sourceHalo) sourceHalo.classList.remove('zoom-hidden');
       zoomOverlay.classList.remove('active');
       zoomImg.removeAttribute('src');
       zoomImg.style.willChange = '';
