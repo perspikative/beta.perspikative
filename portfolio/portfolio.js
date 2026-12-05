@@ -27,6 +27,7 @@
     const WHEEL_MS          = 140;   // lissage de la molette
     const SETTLE_MS         = 300;   // rattrapage après un geste qui dépasse les limites
     const DOUBLE_TAP_MS     = 280;
+    const HALO_RETURN_DELAY_MS = 60; // latence avant que le halo revienne, une fois le zoom fermé
     const TAP_SLOP          = 6;     // px de tolérance avant de considérer un « glissement »
     const FULLSCREEN_RADIUS = 12;    // rayon des coins en plein écran (px, taille VISUELLE)
     const MIN_DOUBLE_ZOOM   = 2;     // niveau du zoom au double-clic
@@ -38,6 +39,7 @@
     // ─── État ────────────────────────────────────────────────────────────
     // status : 'closed' | 'opening' | 'open' | 'closing'
     let status = 'closed';
+    let haloReturnTimer = null; // setTimeout en attente pour le retour du halo
     // view : position/échelle courantes de l'image (coordonnées écran)
     //   x, y   : coin haut-gauche   s : échelle UNIFORME
     //   cx, cy : rognage (px de l'image) pour les miniatures en object-fit: cover
@@ -214,6 +216,7 @@
       Object.assign(view, start);
       render();
 
+      clearTimeout(haloReturnTimer); // annule un éventuel retour du halo encore en attente
       sourceImg.classList.add('zoom-source-hidden');
       if (sourceHalo) sourceHalo.classList.add('zoom-hidden');
       zoomOverlay.classList.add('active');
@@ -226,7 +229,12 @@
 
     function finishClose() {
       sourceImg.classList.remove('zoom-source-hidden');
-      if (sourceHalo) sourceHalo.classList.remove('zoom-hidden');
+      // Le halo revient après une petite latence, une fois l'image de retour
+      // bien en place, pour que son fondu ne démarre pas en même temps qu'elle.
+      clearTimeout(haloReturnTimer);
+      haloReturnTimer = setTimeout(() => {
+        if (sourceHalo) sourceHalo.classList.remove('zoom-hidden');
+      }, HALO_RETURN_DELAY_MS);
       zoomOverlay.classList.remove('active');
       zoomImg.removeAttribute('src');
       zoomImg.style.willChange = '';
