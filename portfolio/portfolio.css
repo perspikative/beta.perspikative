@@ -575,7 +575,7 @@
 
 @media (max-width: 480px) {
   .lightbox-img-halo {
-    filter: blur(40px) saturate(2.6) brightness(0.96);
+    filter: blur(46px) saturate(2.7) brightness(1.04);
   }
 
   .lightbox-img-halo.is-visible {
