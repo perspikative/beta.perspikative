@@ -4032,7 +4032,7 @@ body {
 
   .lightbox-arrow:hover {
     transform: scale(1);
-    background: rgba(50, 50, 50, 0.5);
+    background: rgba(76, 76, 76, 0.5);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   }
 
@@ -4832,7 +4832,7 @@ body {
   }
 
   .lightbox-left {
-    padding-top: 74px;
+    padding-top: 71px;
   }
 }
 
