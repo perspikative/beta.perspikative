@@ -1546,8 +1546,8 @@ main.creations {
     height: 35px;
     cursor: pointer;
     font-size: 2.2rem;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
   }
 
@@ -4018,8 +4018,8 @@ body {
     height: 35px;
     padding: 21px;
     background: rgba(90, 90, 90, 0.5);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
     flex-shrink: 0;
   }
@@ -4032,7 +4032,7 @@ body {
 
   .lightbox-arrow:hover {
     transform: scale(1);
-    background: rgba(70, 70, 70, 0.5);
+    background: rgba(50, 50, 50, 0.5);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   }
 
