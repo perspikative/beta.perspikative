@@ -254,7 +254,7 @@
   // Ajoute simplement une ligne ici pour appliquer l'effet à un nouvel élément.
   // shape: 'pill' (barre type mobile-nav), 'circle' (bouton rond), 'rect' (coins arrondis, avec rectRadius)
   const LIQUID_GLASS_TARGETS = [
-    { selector: '.mobile-nav', shape: 'pill', bezel: 30, maxShift: 14, saturate: 1.1 },
+    { selector: '.mobile-nav', shape: 'pill', bezel: 30, maxShift: 14, saturate: 1.6 },
     { selector: '.search-float-btn', shape: 'circle', bezel: 30, maxShift: 3, blur: 4 },
   ];
 
