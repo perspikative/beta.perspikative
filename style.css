@@ -48,7 +48,7 @@
     --border: rgba(255, 255, 255, 0.12);
     --header-bg: rgba(0, 0, 0, 0.66);
     --logo-filter: drop-shadow(2px 4px 18px rgba(0, 0, 0, 0.6));
-    --nav-mobile-bg: rgba(0, 0, 0, 0.38);
+    --nav-mobile-bg: linear-gradient(to top, rgba(0, 0, 0, 0.94) 40%, rgba(0, 0, 0, 0.4) 85%, transparent 100%);
     --nav-mobile-shadow: 0 -1px 8px 0px rgba(0, 0, 0, 0.2), 0 4px 32px 0px rgba(0, 0, 0, 0.18), 0 10px 52px 0px rgba(0, 0, 0, 0.5), inset 0 0 12px rgba(255, 255, 255, 0.3);
     --search-float-btn-bg: rgba(255, 255, 255, 0.12);
     --search-float-btn-bg-hover: rgba(255, 255, 255, 0.14);
