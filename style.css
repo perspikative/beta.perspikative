@@ -684,7 +684,6 @@ body.menu-open .blur-overlay {
     filter: brightness(108%);
     transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
     box-shadow: var(--nav-mobile-shadow);
-    mix-blend-mode: luminosity;
   }
 
   .mobile-nav.at-bottom {
