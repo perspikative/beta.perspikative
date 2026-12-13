@@ -100,7 +100,7 @@
     this.shape = opts.shape || 'pill';
     this.bezel = opts.bezel || 13;       // largeur (px) de la zone de déformation depuis le bord
     this.maxShift = opts.maxShift || 26; // déplacement max des pixels au bord, en px
-    this.blur = opts.blur != null ? opts.blur : 2; // flou (px) appliqué en plus de la réfraction
+    this.blur = opts.blur != null ? opts.blur : 8; // flou (px) appliqué en plus de la réfraction
     this.rectRadius = opts.rectRadius || 0; // utilisé seulement si shape === 'rect'
     this.filterId = 'liquid-glass-' + (opts.id || Math.random().toString(36).slice(2));
     this.currentWidth = 0;
@@ -254,7 +254,7 @@
   // Ajoute simplement une ligne ici pour appliquer l'effet à un nouvel élément.
   // shape: 'pill' (barre type mobile-nav), 'circle' (bouton rond), 'rect' (coins arrondis, avec rectRadius)
   const LIQUID_GLASS_TARGETS = [
-    { selector: '.mobile-nav', shape: 'pill', bezel: 30, maxShift: 14, saturate: 1.2 },
+    { selector: '.mobile-nav', shape: 'pill', bezel: 30, maxShift: 14, saturate: 1.1 },
     { selector: '.search-float-btn', shape: 'circle', bezel: 30, maxShift: 3, blur: 4 },
   ];
 
