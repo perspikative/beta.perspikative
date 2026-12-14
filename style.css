@@ -2425,9 +2425,10 @@ a {
 
 .mentions-content h1 {
   font-weight: 900;
-  font-size: 2.6rem;
+  font-size: 2.8rem;
   margin-bottom: 0rem;
   text-align: center;
+  line-height: 2.8rem;
   letter-spacing: -0.05rem;
 }
 
