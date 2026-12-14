@@ -679,10 +679,11 @@ body.menu-open .blur-overlay {
     padding: 9.6px 0;
     z-index: 1000;
     overflow: hidden;
-    backdrop-filter: blur(8px) saturate(108%) brightness(108%);
-    -webkit-backdrop-filter: blur(8px) saturate(108%) brightness(108%);
+    backdrop-filter: blur(8px) saturate(160%) brightness(108%);
+    -webkit-backdrop-filter: blur(8px) saturate(160%) brightness(108%);
     transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
     box-shadow: var(--nav-mobile-shadow);
+    mix-blend-mode: luminosity;
   }
 
   .mobile-nav.at-bottom {
