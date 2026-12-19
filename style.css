@@ -676,9 +676,8 @@ body.menu-open .blur-overlay {
     background: var(--nav-mobile-bg);
     border: none;
     border-radius: 26px;
-    padding: 9.6px 0;
+    padding: 9.8px 0;
     z-index: 1000;
-    overflow: hidden;
     backdrop-filter: blur(8px) saturate(160%) brightness(108%);
     -webkit-backdrop-filter: blur(8px) saturate(160%) brightness(108%);
     transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
