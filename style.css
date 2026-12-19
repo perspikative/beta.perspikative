@@ -668,9 +668,9 @@ body.menu-open .blur-overlay {
     justify-content: space-around;
     align-items: center;
     position: fixed;
-    bottom: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
     left: 50%;
-    transform: translate(-50%, 0) scale(1);
+    transform: translateX(-50%);
     transform-origin: center center;
     width: calc(100% - 40px);
     background: var(--nav-mobile-bg);
