@@ -23,7 +23,7 @@
     --border: rgba(0, 0, 0, 0.1);
     --header-bg: rgba(91, 179, 163, 0.70);
     --logo-filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.08));
-    --nav-mobile-bg: rgba(255, 255, 255, 0);
+    --nav-mobile-bg: rgba(255, 255, 255, 0.04);
     --nav-mobile-shadow: 0 4px 22px 0px rgba(0, 0, 0, 0.1), 0 6px 32px 0px rgba(0, 0, 0, 0.18), inset 0 0 12px rgba(255, 255, 255, 0.3);
     --search-float-btn-bg: rgba(255, 255, 255, 0.2);
     --search-float-btn-bg-hover: rgba(255, 255, 255, 0.22);
@@ -67,7 +67,7 @@
     --mobile-menu-shadow: 0 2px 12px rgba(0, 0, 0, 0.14), 0 8px 56px rgba(0, 0, 0, 0.4), inset 0 0 13px rgba(255, 255, 255, 0.2);
     --mobile-menu-text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
     --blur-overlay-bg: rgba(0, 0, 0, 0.36);
-    --filter-panel-bg: rgba(42, 43, 46);
+    --filter-panel-bg: rgba(42, 43, 46, 1);
     --mobile-nav-icon-img: 0 3px 12px rgba(0, 0, 0, 0.6);
     --profile-pic-edit-hint-bg: rgba(10, 20, 18, 0.85);
   }
