@@ -1199,4 +1199,15 @@ if ('serviceWorker' in navigator) {
   );
 }
 
+
+// ============================= 14. ANNÉE DYNAMIQUE FOOTER =============================
+
+const yearElement = document.getElementById('year');
+
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
+
+
+
 // ============================= FIN DU SCRIPT =============================
