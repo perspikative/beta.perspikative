@@ -1520,7 +1520,7 @@ permalink: /art-challenge
       </a>
     </div>
 
-    <p>&copy; 2026 Perspikative™. Tous droits réservés.</p>
+    <p>&copy; <span id="year"></span> Perspikative™. Tous droits réservés.</p>
     <p><a href="/mentions-legales" class="footer-link">Mentions légales</a></p>
     <p><a href="/politique-de-confidentialite" class="footer-link">Politique de confidentialité</a></p>
     <p><a href="/terms-of-service" class="footer-link">Conditions d'utilisation</a></p>
@@ -1530,18 +1530,14 @@ permalink: /art-challenge
   </footer>
 
   <script>
-    const DEADLINE = new Date('2026-08-10T00:00:00'); // Date limite de rendu
+    const DEADLINE = new Date('2026-08-10T00:00:00');
 
-    /* ====================================================
-       COMPTE À REBOURS
-    ==================================================== */
     function pad(n) { return String(n).padStart(2, '0'); }
 
     function updateCountdown() {
       const now  = new Date();
       const diff = DEADLINE - now;
 
-      // Afficher la date limite formatée
       document.getElementById('deadline-text').textContent =
         'Date limite : ' + DEADLINE.toLocaleDateString('fr-FR', {
           weekday: 'long', day: 'numeric', month: 'long', year: 'numeric',
@@ -1578,9 +1574,6 @@ permalink: /art-challenge
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    /* ====================================================
-       ONGLETS GALERIE
-    ==================================================== */
     document.querySelectorAll('.edition-tab').forEach(tab => {
       tab.addEventListener('click', () => {
         // Tabs
@@ -1598,9 +1591,6 @@ permalink: /art-challenge
       });
     });
 
-    /* ====================================================
-       LIGHTBOX
-    ==================================================== */
     const lb      = document.getElementById('ac-lightbox');
     const lbImg   = document.getElementById('ac-lb-img');
     const lbRank  = document.getElementById('ac-lb-rank');
@@ -1627,11 +1617,6 @@ permalink: /art-challenge
     document.getElementById('ac-lb-close').addEventListener('click', acCloseLightbox);
     lb.addEventListener('click', e => { if (e.target === lb) acCloseLightbox(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') acCloseLightbox(); });
-
-    /* ====================================================
-       FOOTER : ANNÉE DYNAMIQUE
-    ==================================================== */
-    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 
   <script>

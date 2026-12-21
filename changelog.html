@@ -573,7 +573,7 @@ permalink: /changelog
       </a>
     </div>
 
-    <p>&copy; 2026 Perspikative™. Tous droits réservés.</p>
+    <p>&copy; <span id="year"></span> Perspikative™. Tous droits réservés.</p>
     <p><a href="/mentions-legales" class="footer-link">Mentions légales</a></p>
     <p><a href="/politique-de-confidentialite" class="footer-link">Politique de confidentialité</a></p>
     <p><a href="/terms-of-service" class="footer-link">Conditions d'utilisation</a></p>
@@ -587,9 +587,7 @@ permalink: /changelog
   </a>
 
   <script>
-    // --- 1. Script de Filtrage Dynamique du Changelog ---
     function filterLogs(category) {
-      // Mettre à jour l'état actif des boutons
       const buttons = document.querySelectorAll('.filter-btn');
       buttons.forEach(btn => btn.classList.remove('active'));
       event.target.classList.add('active');
@@ -613,7 +611,6 @@ permalink: /changelog
             }
           });
 
-          // Afficher ou cacher la carte selon si elle possède du contenu filtré
           if (hasVisibleGroup) {
             item.style.display = 'block';
           } else {
@@ -623,7 +620,6 @@ permalink: /changelog
       });
     }
 
-    // --- 2. Synchronisation de l'Overlay du Menu Mobile ---
     const menuToggle = document.getElementById('menuToggle');
     const blurOverlay = document.querySelector('.blur-overlay');
 

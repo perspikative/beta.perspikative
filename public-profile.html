@@ -208,7 +208,6 @@ permalink: /@
     .pp-name { font-size: 1.8rem; }
   }
 
-  /* ===== SKELETONS DE CHARGEMENT (comme profile.html) ===== */
   #ppName,
   #ppUsername {
     position: relative;
@@ -282,7 +281,6 @@ permalink: /@
     opacity: 1;
   }
 
-  /* Photo : masque circulaire superposé à l'image */
   .skeleton-avatar {
     position: absolute;
     inset: 0;
@@ -342,7 +340,6 @@ permalink: /@
     }
   }
 
-  /* Bio : deux barres qui réservent la place du texte */
   #ppBio .skeleton-bar {
     position: absolute;
     left: 0;
@@ -395,7 +392,6 @@ permalink: /@
     #ppBio .skeleton-bar::after { animation: none; }
   }
 
-  /* ===== Apparition en fondu quand les infos ont chargé ===== */
   .pp-since:not(.is-loaded) {
     opacity: 0;
   }
@@ -404,12 +400,10 @@ permalink: /@
     animation: ppFadeIn 0.5s cubic-bezier(0.4, 0, 0.2, 1) both;
   }
 
-  /* Nom et username : simple fondu, sans mouvement */
   .pp-revealed-fade {
     animation: ppFadeOnly 0.5s cubic-bezier(0.4, 0, 0.2, 1) both;
   }
 
-  /* "Perspikativeur depuis" : même montée que la bio, mais en décalé */
   .pp-since.pp-revealed {
     animation-delay: 0.25s;
   }
@@ -429,7 +423,6 @@ permalink: /@
     .pp-revealed-fade { animation: none; }
   }
 
-  /* ===== État privé / 404 ===== */
   .pp-state {
     display: flex;
     flex-direction: column;
@@ -552,12 +545,10 @@ permalink: /@
 
   <div class="pp-page">
 
-    <!-- Chargement -->
     <div class="pp-loading" id="ppLoading" hidden>
       <div class="lb-spinner"></div>
     </div>
 
-    <!-- Profil public trouvé -->
     <div class="pp-card" id="ppCard">
       <div class="pp-pic-wrapper">
         <span class="skeleton-bar skeleton-avatar" aria-hidden="true"></span>
@@ -576,7 +567,6 @@ permalink: /@
       </div>
     </div>
     
-    <!-- Profil privé -->
     <div class="pp-state" id="ppPrivate" hidden>
       <div class="pp-state-icon">
         <img src="/icons/confidentialite.svg" alt="Profil privé" style="width: 54px; height: 54px; display: block; margin: 0 auto;">
@@ -606,7 +596,7 @@ permalink: /@
       </a>
     </div>
 
-    <p>&copy; 2026 Perspikative™. Tous droits réservés.</p>
+    <p>&copy; <span id="year"></span> Perspikative™. Tous droits réservés.</p>
     <p><a href="/mentions-legales" class="footer-link">Mentions légales</a></p>
     <p><a href="/politique-de-confidentialite" class="footer-link">Politique de confidentialité</a></p>
     <p><a href="/terms-of-service" class="footer-link">Conditions d'utilisation</a></p>
