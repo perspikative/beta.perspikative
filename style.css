@@ -3348,7 +3348,7 @@ body {
 .section-title {
   font-size: 0.9rem;
   color: rgba(255, 255, 255, 0.5);
-  margin: 1.5rem 0 0.8rem 0.5rem;
+  margin: 1.5rem 0 0.8rem 0;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   text-align: left;
