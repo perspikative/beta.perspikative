@@ -1709,8 +1709,8 @@ main.creations {
   position: absolute;
   top: 8px;
   left: 8px;
-  padding: 5.2px 11px;
-  font-size: 0.78rem;
+  padding: 5.6px 11.6px;
+  font-size: 0.86rem;
   font-weight: 600;
   border-radius: 50px;
   backdrop-filter: blur(5px);
@@ -1784,12 +1784,12 @@ main.creations {
   }
   
   .blog-content h2 {
-    font-size: 1.88rem;
+    font-size: 1.9rem;
     text-transform: uppercase;
     margin-bottom: 3px;
     font-weight: 500;
     line-height: 0.8;
-    letter-spacing: 0em;
+    letter-spacing: 0;
   }
   
   .blog-content p {
@@ -5725,6 +5725,16 @@ body {
   -webkit-mask-image: linear-gradient(to top, transparent 50%, #000 62.5%, #000 100%);
   mask-image: linear-gradient(to top, transparent 50%, #000 62.5%, #000 100%);
 }
+
+.nav-blur-layer--6 {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.2) 1%,
+    rgba(0, 0, 0, 0.2) 10%,
+    transparent 50%
+  );
+}
+
 
 @media (max-width: 768px) {
   .nav-blur-gradient {
