@@ -4800,14 +4800,14 @@ body {
 
 /* Tagline */
 .ac-tagline {
-  font-family: 'Maneola', 'Rubik', sans-serif;
-  font-size: clamp(1.9rem, 4vw, 2.4rem);
-  font-weight: 400;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: clamp(2rem, 5vw, 2.6rem);
+  font-weight: 800;
   color: white;
   letter-spacing: 0rem;
   margin: 0 0 14px;
   opacity: 0;
-  line-height: 0.96;
+  line-height: 0.9;
   animation: fadeInUp 1s ease 0.8s forwards;
 }
 
