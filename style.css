@@ -1918,13 +1918,14 @@ main.creations {
   background: rgba(255,255,255,0.05);
   backdrop-filter: blur(15px);
   cursor: pointer;
-  transition: box-shadow 0.2s ease;
+  transition: all 0.2s ease;
   box-shadow:
     inset 0 0 8px rgba(255,255,255,0.25),
     0 4px 15px rgba(0,0,0,0.1);
 }
 
 .social-button:hover {
+  transform: translateX(3px);
   box-shadow:
     inset 0 0 10px rgba(255,255,255,0.3),
     0 8px 16px rgba(0,0,0,0.15);
@@ -4787,7 +4788,6 @@ body {
   50%       { opacity: 0.5; transform: scale(0.7); }
 }
 
-/* Logo animé */
 .ac-logo {
   width: 420px;
   max-width: 88vw;
@@ -4798,20 +4798,18 @@ body {
   margin-bottom: 28px;
 }
 
-/* Tagline */
 .ac-tagline {
   font-family: 'Bricolage Grotesque', sans-serif;
-  font-size: clamp(2rem, 5vw, 2.6rem);
+  font-size: clamp(2.2rem, 5vw, 2.6rem);
   font-weight: 800;
   color: white;
   letter-spacing: 0rem;
   margin: 0 0 14px;
   opacity: 0;
-  line-height: 0.9;
+  line-height: 0.8;
   animation: fadeInUp 1s ease 0.8s forwards;
 }
 
-/* Sous-titre hero */
 .ac-hero-sub {
   font-family: 'Rubik', sans-serif;
   font-size: 1.2rem;
@@ -4982,9 +4980,6 @@ body {
   color: rgba(255, 255, 255, 0.5);
 }
 
-
-/* ── 5. SECTION "C'EST QUOI ?" ─────────────────────────────────────────── */
-
 .ac-what-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -5029,9 +5024,6 @@ body {
   margin: 0;
   line-height: 1.1;
 }
-
-
-/* ── 6. SECTION CONSIGNES ──────────────────────────────────────────────── */
 
 .ac-rules-list {
   list-style: none;
@@ -5078,7 +5070,6 @@ body {
   color: #fff;
 }
 
-/* Thème mis en avant */
 .ac-theme-highlight {
   margin-top: 28px;
   background: linear-gradient(135deg, rgba(0,200,150,0.1), rgba(10,240,208,0.06));
@@ -5115,9 +5106,6 @@ body {
   margin-top: 6px;
   font-style: italic;
 }
-
-
-/* ── 7. SECTION "COMMENT PARTICIPER" ──────────────────────────────────── */
 
 .ac-steps {
   display: flex;
@@ -5188,9 +5176,6 @@ body {
   line-height: 1.6;
   margin: 0;
 }
-
-
-/* ── 8. SECTION RÉCOMPENSES ─────────────────────────────────────────────── */
 
 .ac-prizes {
   display: grid;
@@ -5263,9 +5248,6 @@ body {
   line-height: 1.5;
 }
 
-
-/* ── 10. SECTION SEPARATOR ─────────────────────────────────────────────── */
-
 .ac-section-separator {
   width: 100%;
   height: 1px;
@@ -5273,13 +5255,10 @@ body {
   margin: 0;
 }
 
-
-/* ── 11. RESPONSIVE ─────────────────────────────────────────────────────── */
-
 @media (max-width: 700px) {
   .ac-logo {
-    width: 250px;
-    margin-bottom: 8px;
+    width: 260px;
+    margin-bottom: 9px;
   }
 
   .ac-card {
