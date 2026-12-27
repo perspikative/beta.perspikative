@@ -1728,12 +1728,12 @@ main.creations {
 }
 
 .blog-content h2 {
-  font-family: 'Maneola', sans-serif;
-  font-size: 1.76rem;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 1.9rem;
   text-transform: uppercase;
-  margin-bottom: 5px;
+  margin-bottom: 2px;
   font-weight: 500;
-  line-height: 1.5rem;
+  line-height: 0.8;
   letter-spacing: 0.2px;
 }
 
@@ -1784,11 +1784,11 @@ main.creations {
   }
   
   .blog-content h2 {
-    font-size: 1.86rem;
+    font-size: 1.88rem;
     text-transform: uppercase;
-    margin-bottom: 5px;
+    margin-bottom: 3px;
     font-weight: 500;
-    line-height: 1.5rem;
+    line-height: 0.8;
     letter-spacing: 0em;
   }
   
