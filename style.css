@@ -1860,6 +1860,11 @@ main.creations {
   object-fit: cover;
   border: 2.2px solid rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.profile-image:hover img {
+  transform: scale(1.03);
 }
 
 .profile-title {
@@ -1880,7 +1885,7 @@ main.creations {
   width: 31px;
   height: 31px;
   cursor: pointer;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.15s ease;
   opacity: 0.8;
 }
 
@@ -1915,20 +1920,17 @@ main.creations {
   font-size: 1.05rem;
   padding: 4px 4px;
   border-radius: 50px;
-  background: rgba(255,255,255,0.05);
+  background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(15px);
   cursor: pointer;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
   transition: all 0.2s ease;
-  box-shadow:
-    inset 0 0 8px rgba(255,255,255,0.25),
-    0 4px 15px rgba(0,0,0,0.1);
 }
 
 .social-button:hover {
   transform: translateX(3px);
-  box-shadow:
-    inset 0 0 10px rgba(255,255,255,0.3),
-    0 8px 16px rgba(0,0,0,0.15);
+  background: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08)
 }
 
 .social-button img {
