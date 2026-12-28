@@ -132,7 +132,17 @@ permalink: /portfolio/projets
         </button>
       </div>
     </div>
-
+    
+    <svg style="display: none;">
+      <filter id="pixelate" x="0" y="0">
+        <feFlood x="4" y="4" height="4" width="4"/>
+        <feComposite width="800" height="800"/>
+        <feTile result="a"/>
+        <feComposite in="SourceGraphic" in2="a" operator="in"/>
+        <feMorphology operator="dilate" saturate="126%" radius="5"/>
+      </filter>
+    </svg>
+    
     <section class="creations-grid" id="creations-grid">
       <div class="grid-sizer"></div>
 
