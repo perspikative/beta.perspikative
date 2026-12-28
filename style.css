@@ -1403,7 +1403,9 @@ main.creations {
 .blog-title {
   font-weight: 800;
   font-size: 2.5rem;
-  margin-bottom: 35px;
+  margin: 0;
+  margin-top: 20px;
+  margin-bottom: 60px;
   color: #fff;
   letter-spacing: -1px;
   text-align: center;
@@ -1413,7 +1415,6 @@ main.creations {
 
 /* ============================= 9. RECHERCHER ============================= */
 
-/* --- Boutons flottant Rechercher sur Desktop --- */
 .search-float-btn {
   position: fixed;
   bottom: 20px;
@@ -1448,11 +1449,10 @@ main.creations {
   box-shadow: var(--search-float-btn-box-shadow-hover);
 }
 
-/* Masquage avec opacity et translation pour un effet glissant */
 .search-float-btn.hide {
   opacity: 0;
-  pointer-events: none; /* pour que le bouton ne gêne pas le scroll */
-  transform: translateY(50px) scale(0.7); /* Descend et rétrécit un peu */
+  pointer-events: none; 
+  transform: translateY(50px) scale(0.7); 
 }
 
 @media (max-width: 768px) {
@@ -1461,8 +1461,6 @@ main.creations {
   }
 }
 
-
-/* Conteneur principal qui centre tout */
 .search-page-container {
   display: flex;
   flex-direction: column;
@@ -1472,7 +1470,6 @@ main.creations {
   padding-bottom: 42px;
 }
 
-/* Enveloppe de la zone de recherche (limite la largeur) */
 .search-box-wrapper {
   width: 100%;
   max-width: 600px;
@@ -1481,7 +1478,6 @@ main.creations {
   position: relative;
 }
 
-/* La bulle (Input) */
 .search-bubble {
   display: flex;
   align-items: center;
@@ -1511,7 +1507,6 @@ main.creations {
   flex-shrink: 0;
 }
 
-/* Le champ texte */
 .search-input {
   border: none;
   background: transparent;
@@ -1527,7 +1522,6 @@ main.creations {
   font-weight: 400;
 }
 
-/* Zone des résultats */
 #searchResults {
   width: 100%;
   margin-top: 14px;
@@ -1536,8 +1530,6 @@ main.creations {
   gap: 13px;
   padding-bottom: 0px;
 }
-
-/* --- Cartes de résultat --- */
 
 .result-item {
   display: flex;
@@ -1562,7 +1554,6 @@ main.creations {
     0 6px 16px rgba(0, 0, 0, 0.08);
 }
 
-/* Image miniature du résultat */
 .result-thumb {
   width: 55px;
   height: 55px;
@@ -1573,7 +1564,6 @@ main.creations {
   flex-shrink: 0;
 }
 
-/* Texte du résultat */
 .result-info {
   display: flex;
   flex-direction: column;
@@ -1596,7 +1586,6 @@ main.creations {
   line-height: 1.2;
 }
 
-/* Badge (Catégorie) */
 .badge-cat {
   display: inline-block;
   align-items: center;
@@ -1613,7 +1602,6 @@ main.creations {
   -webkit-backdrop-filter: blur(10px);
 }
 
-/* --- Adaptation Mobile pour la recherche --- */
 @media (max-width: 600px) {
   .search-page-container {
     padding-top: 12px;
@@ -1654,14 +1642,12 @@ main.creations {
   padding: 20px 40px 60px 40px;
 }
 
-/* Grid */
 .blog-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 35px;
 }
 
-/* Card */
 .blog-card {
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(10px);
@@ -1679,12 +1665,10 @@ main.creations {
     box-shadow 0.35s ease;
 }
 
-/* Stagger animation */
 .blog-card:nth-child(1) { animation-delay: 0.1s; }
 .blog-card:nth-child(2) { animation-delay: 0.5s; }
 .blog-card:nth-child(3) { animation-delay: 1s; }
 
-/* Image wrapper = MASQUE */
 .blog-image {
   position: relative;
   aspect-ratio: 5 / 3;
@@ -1692,7 +1676,6 @@ main.creations {
   border-radius: 22px;
 }
 
-/* Image */
 .blog-image img {
   width: 100%;
   height: 100%;
@@ -1719,7 +1702,6 @@ main.creations {
   letter-spacing: 0.05em;
 }
 
-/* Content */
 .blog-content {
   padding: 0 16px 20px 16px;
   border-radius: 0 0 22px 22px;
@@ -1742,14 +1724,12 @@ main.creations {
   color: #ffffff;
 }
 
-/* Link */
 .blog-link {
   text-decoration: none;
   color: inherit;
   display: flex;
 }
 
-/* Hover effects */
 .blog-link:hover .blog-card {
   box-shadow:
     inset 0 0 12px rgba(255,255,255,0.2),
@@ -1760,7 +1740,6 @@ main.creations {
   transform: scale(1.03);
 }
 
-/* Animation */
 @keyframes blogFadeUp {
   to {
     opacity: 1;
@@ -1768,14 +1747,12 @@ main.creations {
   }
 }
 
-/* Responsive */
 @media (max-width: 1000px) {
   .blog-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* Responsive */
 @media (max-width: 800px) {
   .blog-grid {
     grid-template-columns: 1fr;
@@ -1814,7 +1791,6 @@ main.creations {
   }
 }
 
-/* Tag date articles */
 .blog-date {
   display: flex;
   align-items: center;
@@ -1830,6 +1806,8 @@ main.creations {
   height: 16px;
   opacity: 0.8;
 }
+
+
 
 /* ============================= 11. CONTACT ============================= */
 
@@ -2158,8 +2136,8 @@ a {
   font-size: 0.9rem;
   font-weight: 300;
   text-align: center;
-  letter-spacing: 0.5px;     /* joli avec cette police */
-  margin-bottom: 5px;        /* espace entre texte et la bulle */
+  letter-spacing: 0.5px;   
+  margin-bottom: 5px;   
   display: block;
   color: white;
 }
@@ -2167,7 +2145,7 @@ a {
 .count-bubble {
   background: transparent;
   border: 1px solid rgba(255,255,255,0.1);
-  backdrop-filter: none;                 /* pas de flou à l’intérieur */
+  backdrop-filter: none;  
   -webkit-backdrop-filter: none;
   border-radius: 15px;
   padding: 0.3rem 0.8rem;
@@ -2194,7 +2172,6 @@ a {
   }
 }
 
-/* ===== Responsive ===== */
 @media (max-width: 900px) {
   .count-bubble {
     min-width: 50px;
@@ -2223,7 +2200,6 @@ a {
   }
 }
 
-/* ------ Responsive ------ */
 @media (max-width: 768px) {
   .logo-animated {
     width: 200px;
@@ -2274,7 +2250,6 @@ a {
   margin-bottom: 16px;
 }
 
-/* Si tu utilises des <h3> dans les mentions, reprendre #about h3 */
 .mentions-content h3 {
   font-weight: 600;
   font-size: 1.6rem;
@@ -2284,8 +2259,6 @@ a {
   text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
 }
 
-/* Paragraphe principal — reproduit #about p.system-font
-   (s'applique à tous les <p> dans .mentions-content, et aussi aux p.system-font pour rétro-compatibilité) */
 .mentions-content p,
 .mentions-content p.system-font {
   font-family: "Rubik", sans-serif;
@@ -2294,7 +2267,6 @@ a {
   color: #fff;
 }
 
-/* Date et retour */
 .mentions-date {
   text-align: center;
   color: #ccc;
@@ -2310,8 +2282,6 @@ ul {
   font-size: 1.1rem;
   color: #fff;
 }
-
-/* --- Responsive --- */
 
 @media (max-width: 992px) {
   .mentions-content {
@@ -2465,9 +2435,6 @@ ul {
   }
 }
 
-
-
-/* ----- Lien hébergeur (style Perspikative) ----- */
 .host-link {
   position: relative;
   color: #b4fdd4;
@@ -2479,8 +2446,6 @@ ul {
 .host-link:hover {
   color: #ffffff;
 }
-
-
 
 .line {
   display: flex;
@@ -2494,27 +2459,21 @@ ul {
   width: 26px;
   height: 26px;
   display: inline-block;
-
-  /* empêche toute déformation */
   flex-shrink: 0;
   flex: 0 0 26px;
-
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
 }
 
-/* Icône check */
 .line.check::before {
   background-image: url("/icons/check.svg");
 }
 
-/* Icône cross */
 .line.cross::before {
   background-image: url("/icons/cross.svg");
 }
 
-/* Icône block */
 .line.block::before {
   background-image: url("/icons/block.svg");
 }
@@ -2577,7 +2536,6 @@ footer a.footer-link:hover {
   transition: transform 0.3s ease, opacity 0.3s ease, filter 0.3s ease;
 }
 
-/* Effet doux au survol */
 .social-icons a:hover img {
   opacity: 1;
 }
@@ -2600,7 +2558,6 @@ footer a.footer-link:hover {
   }
 }
 
-/* État initial : on cache les icônes et TOUS les paragraphes du footer */
 .social-icons, 
 footer p {
   opacity: 0;
@@ -2609,14 +2566,12 @@ footer p {
               transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* Quand le JS ajoute la classe .is-visible au footer */
 footer.is-visible .social-icons,
 footer.is-visible p {
   opacity: 1;
   transform: translateY(0);
 }
 
-/* Délais d'apparition (Stagger) */
 footer.is-visible .social-icons { transition-delay: 0.1s; }
 footer.is-visible p:nth-of-type(1) { transition-delay: 0.3s; } 
 footer.is-visible p:nth-of-type(2) { transition-delay: 0.5s; } 
@@ -2629,7 +2584,6 @@ footer.is-visible p:nth-of-type(7) { transition-delay: 1.5s; }
 
 
 
-/* --- Mode sombre forcé (toggle utilisateur) --- */
 html[data-theme="dark"] {
   --bg: #0e0f13;
   --text: #f2f2f2;
@@ -2638,7 +2592,6 @@ html[data-theme="dark"] {
   color-scheme: dark;
 }
 
-/* ===== Force le mode sombre partout (desktop + mobile) ===== */
 html[data-theme="dark"] {
   --bg: #0e0f13;
   --text: #f2f2f2;
@@ -2647,7 +2600,6 @@ html[data-theme="dark"] {
   color-scheme: dark;
 }
 
-/* Empêche prefers-color-scheme d’écraser le choix utilisateur */
 @media (prefers-color-scheme: dark) {
   html[data-theme="dark"] {
     --bg: #0e0f13;
@@ -2709,7 +2661,6 @@ html[data-theme="dark"] {
   transition: filter 0.3s ease, transform 0.3s ease;
 }
 
-/* --- Bouton glassmorphism au bas de la carte --- */
 .portfolio-card-cta span {
   position: absolute;
   left: 50%;
@@ -2731,7 +2682,6 @@ html[data-theme="dark"] {
     inset 0 0 10px rgba(255 255 255 / 0.2);
 }
 
-/* --- Hover --- */
 .portfolio-card-cta:hover {
   transform: translateY(-4px);
   box-shadow: 0 4px 17px rgba(0,0,0,0.22);
@@ -2752,7 +2702,6 @@ html[data-theme="dark"] {
   display: block;
 }
 
-/* Bouton glassmorphism */
 .portfolio-btn {
   position: absolute;
   top: 80%;
@@ -2778,7 +2727,6 @@ html[data-theme="dark"] {
   color: #f0f0f0;
 }
 
-/* Images flottantes autour */
 .floating-img {
   position: absolute;
   width: 140px;
@@ -2799,7 +2747,6 @@ html[data-theme="dark"] {
   animation-delay: 3s;
 }
 
-/* Animation flottante */
 @keyframes float {
   0%, 100% { transform: translateY(0) rotate(0deg); }
   25% { transform: translateY(-10px) rotate(-3deg); }
@@ -2807,7 +2754,6 @@ html[data-theme="dark"] {
   75% { transform: translateY(-7px) rotate(-2deg); }
 }
 
-/* Responsive mobile */
 @media (max-width: 700px) {
   .portfolio-card-cta {
     width: 300px;
@@ -2855,10 +2801,6 @@ html[data-theme="dark"] {
 
 
 
-
-
-
-
 .art-gallery {
   margin: 2rem auto;
   max-width: 700px;
@@ -2876,14 +2818,12 @@ html[data-theme="dark"] {
   margin-bottom: 1.6rem;
 }
 
-/* wrapper avec flèches */
 .art-gallery-wrapper {
   position: relative;
   display: flex;
   align-items: center;
 }
 
-/* piste scrollable */
 .art-gallery-track {
   display: flex;
   gap: 1.5rem;
