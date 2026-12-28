@@ -947,9 +947,10 @@ body.home {
 }
 
 #portfolio h2 {
-  font-weight: 700;
-  font-size: 2.4rem;
+  font-weight: 800;
+  font-size: 2.5rem;
   margin-bottom: 20px;
+  letter-spacing: -1px;
   color: #fff;
 }
 
@@ -1400,8 +1401,8 @@ main.creations {
 
 
 .blog-title {
-  font-weight: 700;
-  font-size: 2.4rem;
+  font-weight: 800;
+  font-size: 2.5rem;
   margin-bottom: 35px;
   color: #fff;
   letter-spacing: -1px;
@@ -2008,13 +2009,15 @@ a {
 }
 
 .faq-header h1 {
-  font-size: 3rem;
-  margin-bottom: 10px;
-  letter-spacing: -2px;
+  font-weight: 800;
+  font-size: 2.8rem;
+  margin-bottom: 0;
+  letter-spacing: -1px;
 }
 
 .faq-header p {
   font-size: 1.2rem;
+  margin: 0;
   opacity: 0.8;
 }
 
@@ -2022,6 +2025,7 @@ a {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 10px;
+  margin-bottom: 10px;
 }
 
 .faq-card {
