@@ -622,7 +622,6 @@
   cursor: zoom-in;
   will-change: transform, border-radius;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
-  filter: url(#pixelate);
   transition:
     transform 0.62s cubic-bezier(0.65, 0, 0.35, 1),
     border-radius 0.62s cubic-bezier(0.65, 0, 0.35, 1);
@@ -632,8 +631,6 @@
   border-radius: 10px;
 }
 
-/* image d'origine masquée pendant que le clone plein écran est actif,
-   pour éviter le doublon visuel derrière l'overlay */
 #lightbox-img.zoom-source-hidden {
   visibility: hidden;
 }
@@ -641,7 +638,6 @@
 .lightbox-left img,
 #lightbox-img {
   cursor: zoom-in;
-  filter: url(#pixelate);
 }
 
 @media (prefers-reduced-motion: reduce) {
