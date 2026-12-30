@@ -137,6 +137,7 @@
 .article-body p:not(.article-lead) {
   opacity: 0.9;
   font-size: 1.15rem;
+  font-weight: 400;
   letter-spacing: -0.1px;
   padding-right: 36px;
   padding-left: 36px;
