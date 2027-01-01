@@ -3701,15 +3701,16 @@ body {
 .lb-comments-header {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+  margin-bottom: 0.9rem;
 }
 
 .lb-comments-title {
   font-family: 'Rubik', sans-serif;
-  font-weight: 700;
+  font-weight: 800;
   font-size: 1.4rem;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   color: #ffffff;
   opacity: 0.7;
 }
@@ -3850,9 +3851,9 @@ body {
 
 .lb-comment-time {
   font-family: 'Rubik', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 0.72rem;
-  color: rgba(255,255,255,0.5);
+  color: rgba(255, 255, 255, 0.6);
 }
 
 .lb-comment-text {
@@ -3860,7 +3861,7 @@ body {
   font-weight: 400;
   font-size: 0.95rem;
   line-height: 1.3;
-  color: rgba(255,255,255,0.90);
+  color: rgba(255, 255, 255, 0.9);
   word-break: break-word;
   overflow-wrap: break-word;
 }
@@ -3927,7 +3928,7 @@ body {
 }
 
 .lb-comment-form {
-  padding: 0px;
+  padding: 10px 0 0 0;
 }
 
 .lb-comment-guest {
@@ -4014,7 +4015,7 @@ body {
   resize: none;
   font-family: 'Rubik', sans-serif;
   font-size: 0.9rem;
-  font-weight: 300;
+  font-weight: 400;
   color: #ffffff;
   line-height: 1.3;
   min-height: 22px;
@@ -4067,11 +4068,12 @@ body {
     display: flex;
     align-items: center;
     align-self: center;
+    margin-bottom: 1rem;
   }
 
   .lb-comment-form {
     padding: 0;
-    margin-top: 14px;
+    margin-top: 8px;
     margin-bottom: 18px;
   }
 
@@ -4316,11 +4318,9 @@ body {
   }
 }
 
-/* ─── Section commentaires : pleine largeur sous les deux colonnes ───────── */
-
 .lb-comments {
   width: 100%;
-  margin-top: 2px;
+  margin-top: 4px;
   border-top: 3px solid rgba(255, 255, 255, 0.1);
   padding-top: 14px;
   display: flex;
@@ -4328,11 +4328,6 @@ body {
   gap: 10px;
   box-sizing: border-box;
 }
-
-
-
-
-
 
 
 
@@ -4365,7 +4360,6 @@ body {
   visibility: visible;
 }
 
-/* Desktop : c'est l'overlay qui scrolle, pas la window */
 @media (min-width: 701px) {
   .lightbox-overlay {
     overflow-y: scroll;
@@ -4381,7 +4375,6 @@ body {
   }
 }
 
-/* Mobile : c'est la window qui scrolle, pas l'overlay */
 @media (max-width: 700px) {
   .lightbox-window {
     flex-direction: column;
@@ -4390,10 +4383,9 @@ body {
     padding: 10px 15px;
     gap: 8px;
     max-height: 100dvh;
-    overflow-y: auto;           /* scroll uniquement ici sur mobile */
+    overflow-y: auto;   
     -webkit-overflow-scrolling: touch;
     border-radius: 0px;
-    /* pas de margin-top/bottom sur mobile */
   }
 }
 
@@ -4420,28 +4412,24 @@ body {
 
 
 
-
-
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 12px; /* ajuste selon ton design */
+  gap: 12px; 
 }
 
 .account-icon img,
 .burger-icon img {
-  width: 28px; /* ajuste à ta taille d'icône actuelle */
+  width: 28px; 
   height: 28px;
 }
 
-/* Desktop : compte à DROITE du menu */
 @media (min-width: 769px) {
   .nav-actions {
     flex-direction: row-reverse;
   }
 }
 
-/* Mobile : compte à GAUCHE du menu (ordre HTML naturel) */
 @media (max-width: 768px) {
   .nav-actions {
     flex-direction: row;
@@ -4450,10 +4438,6 @@ body {
 
 
 
-
-
-
-/* ── Barre de commentaire désactivée (limite quotidienne atteinte) ── */
 #lb-comment-textarea:disabled {
   pointer-events: none;
   cursor: not-allowed;
